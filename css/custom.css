@@ -1,13 +1,57 @@
 :root{
-    color-scheme: light dark;
 
     --primary-color: #50434C;
     --secondary-color: #C2C9C9;
     --accent-color: #D77F43;
     --accent-color-hover:#E0AD66;
+    --heading-font:'Manrope', sans-serif;
+    --text-font: 'Inter', sans-serif;
     
 }
 
-body .hero{
+h1, h2, h5{
+    font-family: var(--heading-font);
+}
 
+p,a{
+    font-family: var(--text-font);
+}
+
+h1.display-3{
+    font-weight: 600;
+}
+
+body.bg-dark{
+    background-color: var(--primary-color);
+}
+
+body .btn-success {
+    background-color: var(--accent-color);
+}
+
+body .btn-success:hover{
+    background-color: var(--accent-color-hover);
+}
+
+img.card-img-top{
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+}
+
+section.bg-secondary{
+    color: none;
+    background: none;
+    background-color: none;
+}
+
+section.hero{
+    background-image: url('../img/diamond-eyes.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+section .container{
+    width: 100%;
 }
