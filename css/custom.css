@@ -1,6 +1,6 @@
 :root{
 
-    --primary-color: #50434C;
+    --primary-color: #1b1119;  31222d
     --secondary-color: #C2C9C9;
     --accent-color: #D77F43;
     --accent-color-hover:#E0AD66;
@@ -22,8 +22,13 @@ h1.display-3{
 }
 
 body.bg-dark{
-    background-color: var(--primary-color);
+    background-color: var(--primary-color) !important; /*no es muy recomendable, pero xd*/
 }
+
+nav.bg-secondary{
+    background-color: var();
+}
+
 
 body .btn-success {
     background-color: var(--accent-color);
@@ -53,5 +58,5 @@ section.hero{
 }
 
 section .container{
-    width: 100%;
+    max-width: 1444px;
 }
