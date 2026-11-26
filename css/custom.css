@@ -1,0 +1,13 @@
+:root{
+    color-scheme: light dark;
+
+    --primary-color: #50434C;
+    --secondary-color: #C2C9C9;
+    --accent-color: #D77F43;
+    --accent-color-hover:#E0AD66;
+    
+}
+
+body .hero{
+
+}
