@@ -54,7 +54,7 @@ body{
         border-radius: 1rem;
         background-image: url('../img/diamond-eyes.jpg');
         background-repeat: no-repeat;
-        background-position: top-;
+        background-position: top;
         background-size: cover;
         text-shadow: 0 2px 6px rgba(0,0,0,0.6);
     }
